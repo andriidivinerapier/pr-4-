@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> ПР №4)</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+
+    <header>
+        <h1>ПР №4</h1>
+        <button id="theme-toggle">Змінити тему</button>
+    </header>
+
+    <main>
+        <section class="form-section">
+            <h2>Ваші дані</h2>
+            <input type="text" id="user-name" placeholder="Введіть ваше ім'я">
+        </section>
+
+        <section class="search-section">
+            <h2>Наші партнери</h2>
+            <input type="text" id="search-input" placeholder="Пошук за іменем...">
+        </section>
+
+        <div id="loader" class="loader">Завантаження...</div>
+        <div id="data-container" class="grid-container"></div>
+        <div id="not-found" style="display: none;">Нічого не знайдено 🔍</div>
+
+        <section class="chart-section">
+            <canvas id="myChart"></canvas>
+        </section>
+    </main>
+<footer>
+    <p>© 2026 | <span id="current-time"></span></p>
+</footer>
+    <script src="script.js"></script>
+</body>
+</html>
